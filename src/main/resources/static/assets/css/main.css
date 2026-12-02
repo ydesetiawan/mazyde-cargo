@@ -1754,13 +1754,13 @@ section {
   width: 100%;
   min-height: 50vh;
   /*background-color: var(--color-secondary);*/
-  background-color: var(--color-custom);
+  background-color: #fdc500;
   background-image: url("../img/hero-bg.png");
   background-size: cover;
   background-position: center;
   position: relative;
   padding: 120px 0 60px 0;
-  color: rgba(255, 255, 255, 0.8);
+  color: rgba(14, 29, 52, 0.85);
 }
 
 .hero h2 {
@@ -1768,7 +1768,7 @@ section {
   padding: 0;
   font-size: 48px;
   font-weight: 700;
-  color: #fff;
+  color: #0e1d34;
 }
 
 @media (max-width: 575px) {
