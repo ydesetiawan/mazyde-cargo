@@ -323,8 +323,12 @@ section {
   font-size: 30px;
   margin: 0;
   font-weight: 700;
-  color: #fff;
+  color: #0e1d34;
   font-family: var(--font-primary);
+}
+
+.header.sticked .logo h1 {
+  color: #fff;
 }
 
 /*--------------------------------------------------------------
@@ -356,7 +360,7 @@ section {
     font-family: var(--font-primary);
     font-size: 16px;
     font-weight: 400;
-    color: rgba(255, 255, 255, 0.6);
+    color: rgba(14, 29, 52, 0.75);
     white-space: nowrap;
     transition: 0.3s;
   }
@@ -372,6 +376,18 @@ section {
   .navbar .active,
   .navbar .active:focus,
   .navbar li:hover>a {
+    color: #0e1d34;
+  }
+
+  .header.sticked .navbar a,
+  .header.sticked .navbar a:focus {
+    color: rgba(255, 255, 255, 0.6);
+  }
+
+  .header.sticked .navbar a:hover,
+  .header.sticked .navbar .active,
+  .header.sticked .navbar .active:focus,
+  .header.sticked .navbar li:hover>a {
     color: #fff;
   }
 
@@ -551,13 +567,17 @@ section {
   }
 
   .mobile-nav-show {
-    color: #fff;
+    color: #0e1d34;
     font-size: 28px;
     cursor: pointer;
     line-height: 0;
     transition: 0.5s;
     z-index: 9999;
     margin-right: 10px;
+  }
+
+  .header.sticked .mobile-nav-show {
+    color: #fff;
   }
 
   .mobile-nav-hide {
